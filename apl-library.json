@@ -1,0 +1,20 @@
+{
+  "name": "openclassifier",
+  "package": "openclassifier",
+  "version": "1.0.0",
+  "title": "مكتبة openclassifier — مكتبة openclassifier للغة APL للغة APL",
+  "description": "مكتبة openclassifier للغة APL. كلمات عربية للغة APL تلف حزمة openclassifier.",
+  "entry": "openclassifier_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openclassifier"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openclassifier"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openclassifier"
+}
