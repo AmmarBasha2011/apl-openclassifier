@@ -3,7 +3,7 @@
  "package": "openclassifier",
  "version": "1.0.0",
  "title": "مكتبة openclassifier للغة APL",
- "description": "مكتبة openclassifier للغة APL. كلمات عربية للغة APL تلف حزمة openclassifier.",
+ "description": "تصنيف المستندات عبر خدمة سريعة بأسماء عربية: النصوص وصفحات PDF.",
  "entry": "openclassifier_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
